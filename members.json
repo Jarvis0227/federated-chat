@@ -104,11 +104,11 @@
     "chatName": "清吾长亭",
     "chatUrl": "https://qingwu.ink/chat",
     "siteIconUrl": "https://www.qingwu.ink/images/avatar.jpg",
-    "homeserver": "matrix.rainzt.cn",
+    "homeserver": "matrix.qingwu.ink",
     "color": "#c23a55",
-    "matrixUserId": "@qingwu:matrix.rainzt.cn",
-    "matrixAccountType": "relay",
-    "matrixRelayUserId": "@qingwuzf:matrix.rainzt.cn",
+    "matrixUserId": "@qingwu:matrix.qingwu.ink",
+    "matrixAccountType": "user",
+    "matrixRelayUserId": "",
     "githubUsername": "hjphh11"
   },
   {
